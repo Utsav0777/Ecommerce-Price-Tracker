@@ -1,0 +1,17 @@
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Database files
+*.db
+
+# Power BI temporary files
+*.tmp
+
+# VS Code settings
+.vscode/
